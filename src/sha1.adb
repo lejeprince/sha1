@@ -168,7 +168,7 @@ is
          function Convert is new Ada.Unchecked_Conversion
            (Stream_Element_Array_4, Unsigned_32);
       begin
-         for I in W'Range loop
+         for I in Unsigned_32 range 0 .. 15 loop
             if Default_Bit_Order /= High_Order_First then
                W (I) :=
                  Swapped
